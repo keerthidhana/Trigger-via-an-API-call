@@ -1,0 +1,12 @@
+name: API Trigger Example
+ 
+on:
+  repository_dispatch:
+    types: [run-from-api]
+ 
+jobs:
+  api-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: API trigger message
+        run: echo "Workflow triggered via API call"
